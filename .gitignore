@@ -1,0 +1,26 @@
+﻿.venv/
+__pycache__/
+*.pyc
+storage/
+*.mp4
+.env
+config.toml
+_fix_webui.py
+_fix_webui2.py
+_server_output.txt
+
+# Additional exclusions
+_gui_check.py
+_gen_ui.py
+_fix_agent_check.py
+_add_rag.py
+_test_fc.py
+_scan_api.py
+ngrok.exe
+test_phase*.py
+*.py~
+.DS_Store
+Thumbs.db
+resource/songs/
+uv.lock
+resource/fonts/
