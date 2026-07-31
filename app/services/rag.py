@@ -1,4 +1,4 @@
-import os, logging
+﻿import os, logging
 from pathlib import Path
 
 logger = logging.getLogger(__name__)
@@ -6,8 +6,8 @@ logger = logging.getLogger(__name__)
 os.environ.setdefault("HF_ENDPOINT", "https://hf-mirror.com")
 
 
-CHROMA_PERSIST_DIR = "storage/chroma_db"
-KB_FILE = "storage/product_kb.md"
+CHROMA_PERSIST_DIR = "data/chroma_db"
+KB_FILE = "data/product_kb.md"
 COLLECTION_NAME = "telecom_products"
 EMBEDDING_MODEL = "BAAI/bge-small-zh"
 

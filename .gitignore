@@ -24,3 +24,6 @@ Thumbs.db
 resource/songs/
 uv.lock
 resource/fonts/
+
+chroma_db/
+chroma.sqlite3
